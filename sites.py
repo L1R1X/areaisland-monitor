@@ -14,13 +14,27 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 
 
 def _get(url, timeout=40):
-    req = urllib.request.Request(url, headers={
-        "User-Agent": UA,
-        "Accept": "*/*",
-        "Accept-Language": "ja,en;q=0.8",
-    })
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+    # GitHub IP часто ловит 403 - пробуем напрямую, потом через r.jina.ai
+    try:
+        req = urllib.request.Request(url, headers={
+            "User-Agent": UA,
+            "Accept": "*/*",
+            "Accept-Language": "ja,en;q=0.8",
+        })
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.read()
+    except Exception:
+        pass
+    try:
+        jurl = "https://r.jina.ai/http://" + url.split("://",1)[1] if "://" in url else "https://r.jina.ai/"+url
+        req = urllib.request.Request(jurl, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            txt = r.read().decode("utf-8", errors="replace")
+            # jina отдаёт markdown - вернём как байты, парсер сам найдёт pid
+            return txt.encode("utf-8")
+    except Exception:
+        pass
+    raise RuntimeError(f"fetch failed {url}")
 
 
 # ---------------------------------------------------------------- t-route
@@ -340,7 +354,7 @@ def fetch_jh_info():
 # поэтому не качаем каталог целиком, а спрашиваем поиск магазина
 # по нескольким словам и объединяем результаты.
 
-ORIG_KEYWORDS = ["オリカラ", "オリジナルカラー", "限定カラー", "別注"]
+ORIG_KEYWORDS = ["オリカラ", "オリジナルカラー", "限定カラー", "別注", "1091"]
 
 _PI_NAME_RE = re.compile(
     r'<div class="name"><a href="\?pid=(\d+)">(.*?)</a></div>', re.S)
@@ -514,7 +528,61 @@ AREA_ISLAND_URL = "https://www.area-island.com"
 
 
 def fetch_area_island():
-    return _fetch_colorme_orig(AREA_ISLAND_URL, AREA_ISLAND_NAME, "ai")
+    # весь каталог - без ключевых слов, просто свежие страницы
+    items=[]
+    seen=set()
+    for page in range(1, 15):
+        kw=""
+        # пробуем пустой поиск - отдаёт все товары по новизне
+        url = f"{AREA_ISLAND_URL}/?mode=srh&sort=n"
+        if page>1:
+            url+=f"&page={page}"
+        try:
+            raw=_get(url)
+            try:
+                html=raw.decode("euc_jisx0213")
+            except:
+                html=raw.decode("euc_jp", errors="replace")
+            # если jina вернул markdown - пробуем парсить как раньше
+            if "<div class=\"product_item\"" not in html and "product_item" not in html:
+                # попробуем распарсить markdown pid ссылки
+                import re as _re2
+                for m in _re2.finditer(r'\?pid=(\d+)', html):
+                    pid=m.group(1)
+                    if pid not in seen:
+                        # заглушка - имя возьмём из окружения
+                        seen.add(pid)
+                        # найти имя рядом
+                        ctx=html[max(0,m.start()-500):m.end()+500]
+                        nm=_re2.search(r'\[([^\]]+)\]\(.*?pid='+pid, ctx)
+                        title=nm.group(1) if nm else f"Area Island {pid}"
+                        items.append({"uid":f"ai{pid}","title":title,"price":"—","link":f"{AREA_ISLAND_URL}/?pid={pid}","shop":AREA_ISLAND_NAME,"extra":"","prefiltered":True})
+            else:
+                chunk=[]
+                for block in html.split('<div class="product_item"')[1:]:
+                    import re as _re2
+                    nm=_re2.search(r'<div class="name"><a href="\?pid=(\d+)">(.*?)</a></div>', block, _re2.S)
+                    if not nm:
+                        continue
+                    pid, name_html=nm.groups()
+                    title=_re2.sub(r"<[^>]+>","", name_html).strip()
+                    if not title or pid in seen:
+                        continue
+                    tail=block[nm.end():]
+                    pm=_re2.search(r'<div class="price">(.*?)(?:</div>|$)', tail, _re2.S)
+                    price=_re2.sub(r"<[^>]+>","", pm.group(1)).strip() if pm else ""
+                    sold=bool(_re2.search(r'(SOLD\s*OUT|売り切れ|完売|在庫切れ)', tail, _re2.I))
+                    seen.add(pid)
+                    chunk.append({"uid":f"ai{pid}","title":title,"price":price.replace("円"," ¥") if price else "—","link":f"{AREA_ISLAND_URL}/?pid={pid}","shop":AREA_ISLAND_NAME,"extra":"распродано" if sold else "","prefiltered":True})
+                if not chunk:
+                    break
+                items.extend(chunk)
+                if len(chunk)<20:
+                    break
+        except Exception as e:
+            break
+        import time as _t; _t.sleep(0.5)
+    return items
 
 
 TOMO_NAME = "Pro Shop Tomo"
