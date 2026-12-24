@@ -1884,10 +1884,10 @@
     "ai192470331": {
       "uid": "ai192470331",
       "title": "ハイテナ　Esnix LT Trout",
-      "price": "2,500 ¥(税込2,750 ¥)",
+      "price": "2,250 ¥(税込2,475 ¥)",
       "link": "https://www.area-island.com/?pid=192470331",
       "shop": "Area Island",
-      "extra": "распродано",
+      "extra": "",
       "prefiltered": true
     },
     "ai192469841": {
@@ -12601,5 +12601,5 @@
       "prefiltered": true
     }
   },
-  "last_check": "2026-12-24T06:46:22.522435+03:00"
+  "last_check": "2026-12-24T06:51:13.943926+03:00"
 }
