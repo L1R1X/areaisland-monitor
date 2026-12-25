@@ -1,12 +1,21 @@
 {
   "items": {
+    "ai195445674": {
+      "uid": "ai195445674",
+      "title": "オフィスユーカリ　Bクラッシュ アルミ（BCR AL）【1091カラー】",
+      "price": "495 ¥(税込545 ¥)",
+      "link": "https://www.area-island.com/?pid=195445674",
+      "shop": "Area Island",
+      "extra": "",
+      "prefiltered": true
+    },
     "ai195445396": {
       "uid": "ai195445396",
       "title": "サウリブ　ニョロン〜 F-DR【1091カラー】",
       "price": "1,530 ¥(税込1,683 ¥)",
       "link": "https://www.area-island.com/?pid=195445396",
       "shop": "Area Island",
-      "extra": "распродано",
+      "extra": "",
       "prefiltered": true
     },
     "ai195295575": {
@@ -12590,16 +12599,7 @@
       "shop": "Area Island",
       "extra": "",
       "prefiltered": true
-    },
-    "ai176665643": {
-      "uid": "ai176665643",
-      "title": "アンデット ファクトリー　ラプラス・ディー 61LL (Laplace-D)",
-      "price": "44,100 ¥(税込48,510 ¥)",
-      "link": "https://www.area-island.com/?pid=176665643",
-      "shop": "Area Island",
-      "extra": "распродано",
-      "prefiltered": true
     }
   },
-  "last_check": "2026-12-25T09:11:09.825059+03:00"
+  "last_check": "2026-12-25T09:16:12.030484+03:00"
 }
