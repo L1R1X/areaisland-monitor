@@ -2232,15 +2232,6 @@
       "extra": "",
       "prefiltered": true
     },
-    "ai191992381": {
-      "uid": "ai191992381",
-      "title": "ムカイ　プラグ各種【2026有頂天カラー】",
-      "price": "1,350 ¥(税込1,485 ¥)",
-      "link": "https://www.area-island.com/?pid=191992381",
-      "shop": "Area Island",
-      "extra": "",
-      "prefiltered": true
-    },
     "ai191966775": {
       "uid": "ai191966775",
       "title": "ヤリエ　KZフック　NO.740　33本入り",
@@ -5877,15 +5868,6 @@
       "extra": "",
       "prefiltered": true
     },
-    "ai186690833": {
-      "uid": "ai186690833",
-      "title": "ムカイ　プラグ各種【2025有頂天カラー】",
-      "price": "1,350 ¥(税込1,485 ¥)",
-      "link": "https://www.area-island.com/?pid=186690833",
-      "shop": "Area Island",
-      "extra": "",
-      "prefiltered": true
-    },
     "ai186644108": {
       "uid": "ai186644108",
       "title": "ヴァンフック　288ストッカー 【フッソブラック】",
@@ -7686,15 +7668,6 @@
       "extra": "распродано",
       "prefiltered": true
     },
-    "ai183923818": {
-      "uid": "ai183923818",
-      "title": "ムカイ　プラグ各種　【1091カラー】",
-      "price": "1,260 ¥(税込1,386 ¥)",
-      "link": "https://www.area-island.com/?pid=183923818",
-      "shop": "Area Island",
-      "extra": "",
-      "prefiltered": true
-    },
     "ai183923742": {
       "uid": "ai183923742",
       "title": "ディスプラウト　リタDR-SS　【1091カラー】",
@@ -7945,24 +7918,6 @@
       "link": "https://www.area-island.com/?pid=183470139",
       "shop": "Area Island",
       "extra": "распродано",
-      "prefiltered": true
-    },
-    "ai183460675": {
-      "uid": "ai183460675",
-      "title": "ムカイ　ポゴシリーズ【有頂天カラー】",
-      "price": "1,260 ¥(税込1,386 ¥)",
-      "link": "https://www.area-island.com/?pid=183460675",
-      "shop": "Area Island",
-      "extra": "",
-      "prefiltered": true
-    },
-    "ai183460505": {
-      "uid": "ai183460505",
-      "title": "ムカイ　ポゴクラ30DR【有頂天カラー】",
-      "price": "1,350 ¥(税込1,485 ¥)",
-      "link": "https://www.area-island.com/?pid=183460505",
-      "shop": "Area Island",
-      "extra": "",
       "prefiltered": true
     },
     "ai183449388": {
@@ -9630,15 +9585,6 @@
       "extra": "распродано",
       "prefiltered": true
     },
-    "ai181432984": {
-      "uid": "ai181432984",
-      "title": "ムカイ　プラグ各種【2024有頂天カラー】",
-      "price": "1,260 ¥(税込1,386 ¥)",
-      "link": "https://www.area-island.com/?pid=181432984",
-      "shop": "Area Island",
-      "extra": "",
-      "prefiltered": true
-    },
     "ai181415699": {
       "uid": "ai181415699",
       "title": "ディスプラウト　リタDR-SS",
@@ -10467,15 +10413,6 @@
       "extra": "",
       "prefiltered": true
     },
-    "ai179872189": {
-      "uid": "ai179872189",
-      "title": "ムカイ　トレモ28DR F　【1091カラー】",
-      "price": "1,170 ¥(税込1,287 ¥)",
-      "link": "https://www.area-island.com/?pid=179872189",
-      "shop": "Area Island",
-      "extra": "распродано",
-      "prefiltered": true
-    },
     "ai179832344": {
       "uid": "ai179832344",
       "title": "アイジェットリンク　ブラストイットミノー66F【HERO’Sカラー】",
@@ -10564,15 +10501,6 @@
       "link": "https://www.area-island.com/?pid=179529164",
       "shop": "Area Island",
       "extra": "",
-      "prefiltered": true
-    },
-    "ai179527943": {
-      "uid": "ai179527943",
-      "title": "ムカイ　ポゴシリーズ【1091カラー】",
-      "price": "1,260 ¥(税込1,386 ¥)",
-      "link": "https://www.area-island.com/?pid=179527943",
-      "shop": "Area Island",
-      "extra": "распродано",
       "prefiltered": true
     },
     "ai179473323": {
@@ -12599,7 +12527,79 @@
       "shop": "Area Island",
       "extra": "",
       "prefiltered": true
+    },
+    "ai176665643": {
+      "uid": "ai176665643",
+      "title": "アンデット ファクトリー　ラプラス・ディー 61LL (Laplace-D)",
+      "price": "44,100 ¥(税込48,510 ¥)",
+      "link": "https://www.area-island.com/?pid=176665643",
+      "shop": "Area Island",
+      "extra": "распродано",
+      "prefiltered": true
+    },
+    "ai176648308": {
+      "uid": "ai176648308",
+      "title": "ABU（アブガルシア）　カーブブレードPEシザーズ105",
+      "price": "1,080 ¥(税込1,188 ¥)",
+      "link": "https://www.area-island.com/?pid=176648308",
+      "shop": "Area Island",
+      "extra": "",
+      "prefiltered": true
+    },
+    "ai176571075": {
+      "uid": "ai176571075",
+      "title": "SLPW EX LTスプール2",
+      "price": "16,500 ¥(税込18,150 ¥)",
+      "link": "https://www.area-island.com/?pid=176571075",
+      "shop": "Area Island",
+      "extra": "",
+      "prefiltered": true
+    },
+    "ai176556487": {
+      "uid": "ai176556487",
+      "title": "ラッキークラフト×ulcus　ディープクラピー【ulcusカラー】",
+      "price": "1,500 ¥(税込1,650 ¥)",
+      "link": "https://www.area-island.com/?pid=176556487",
+      "shop": "Area Island",
+      "extra": "распродано",
+      "prefiltered": true
+    },
+    "ai176539019": {
+      "uid": "ai176539019",
+      "title": "ハルシオンシステム　ひぶぺんmini AREA リズモチューン【限定カラー】",
+      "price": "1,600 ¥(税込1,760 ¥)",
+      "link": "https://www.area-island.com/?pid=176539019",
+      "shop": "Area Island",
+      "extra": "распродано",
+      "prefiltered": true
+    },
+    "ai176503069": {
+      "uid": "ai176503069",
+      "title": "ヴァルケイン　ダーインスレイヴコードグライガン 6’1UL",
+      "price": "43,200 ¥(税込47,520 ¥)",
+      "link": "https://www.area-island.com/?pid=176503069",
+      "shop": "Area Island",
+      "extra": "",
+      "prefiltered": true
+    },
+    "ai176502585": {
+      "uid": "ai176502585",
+      "title": "ヴァルケイン　ダーインスレイヴコードグライガン 6’1L",
+      "price": "43,200 ¥(税込47,520 ¥)",
+      "link": "https://www.area-island.com/?pid=176502585",
+      "shop": "Area Island",
+      "extra": "",
+      "prefiltered": true
+    },
+    "ai176360234": {
+      "uid": "ai176360234",
+      "title": "イケクラ　りばにょろ45S",
+      "price": "1,650 ¥(税込1,815 ¥)",
+      "link": "https://www.area-island.com/?pid=176360234",
+      "shop": "Area Island",
+      "extra": "распродано",
+      "prefiltered": true
     }
   },
-  "last_check": "2026-12-26T09:26:04.749380+03:00"
+  "last_check": "2026-12-26T09:31:28.757351+03:00"
 }
