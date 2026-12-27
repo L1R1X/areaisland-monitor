@@ -3597,7 +3597,7 @@
       "price": "495 ¥(税込545 ¥)",
       "link": "https://www.area-island.com/?pid=189966354",
       "shop": "Area Island",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true
     },
     "ai189952570": {
@@ -4605,7 +4605,7 @@
       "price": "1,305 ¥(税込1,436 ¥)",
       "link": "https://www.area-island.com/?pid=188888048",
       "shop": "Area Island",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true
     },
     "ai188887793": {
@@ -4614,7 +4614,7 @@
       "price": "495 ¥(税込545 ¥)",
       "link": "https://www.area-island.com/?pid=188887793",
       "shop": "Area Island",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true
     },
     "ai188887672": {
@@ -4803,7 +4803,7 @@
       "price": "495 ¥(税込545 ¥)",
       "link": "https://www.area-island.com/?pid=188635008",
       "shop": "Area Island",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true
     },
     "ai188611114": {
@@ -8736,7 +8736,7 @@
       "price": "1,600 ¥(税込1,760 ¥)",
       "link": "https://www.area-island.com/?pid=182703038",
       "shop": "Area Island",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true
     },
     "ai182702983": {
@@ -12601,5 +12601,5 @@
       "prefiltered": true
     }
   },
-  "last_check": "2026-12-27T09:36:20.105814+03:00"
+  "last_check": "2026-12-27T09:41:11.487586+03:00"
 }
