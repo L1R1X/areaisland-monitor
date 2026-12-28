@@ -3579,7 +3579,7 @@
       "price": "1,600 ¥(税込1,760 ¥)",
       "link": "https://www.area-island.com/?pid=190014083",
       "shop": "Area Island",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true
     },
     "ai190014055": {
@@ -4687,15 +4687,6 @@
       "link": "https://www.area-island.com/?pid=188721753",
       "shop": "Area Island",
       "extra": "",
-      "prefiltered": true
-    },
-    "ai188701578": {
-      "uid": "ai188701578",
-      "title": "アンデッドファクトリー　ヘルドライブ 44FS　【カフェコーク】",
-      "price": "1,600 ¥(税込1,760 ¥)",
-      "link": "https://www.area-island.com/?pid=188701578",
-      "shop": "Area Island",
-      "extra": "распродано",
       "prefiltered": true
     },
     "ai188701544": {
@@ -6660,15 +6651,6 @@
       "extra": "распродано",
       "prefiltered": true
     },
-    "ai185492349": {
-      "uid": "ai185492349",
-      "title": "アンデッドファクトリー　ヘルドライブ 44S",
-      "price": "1,440 ¥(税込1,584 ¥)",
-      "link": "https://www.area-island.com/?pid=185492349",
-      "shop": "Area Island",
-      "extra": "",
-      "prefiltered": true
-    },
     "ai185414018": {
       "uid": "ai185414018",
       "title": "ムカイ エアースティックZERO【ASZ-1572UL-S】",
@@ -8420,15 +8402,6 @@
       "title": "ラッキークラフト　アンフェア63 SLIM MAX SS",
       "price": "1,305 ¥(税込1,436 ¥)",
       "link": "https://www.area-island.com/?pid=183026441",
-      "shop": "Area Island",
-      "extra": "",
-      "prefiltered": true
-    },
-    "ai183004974": {
-      "uid": "ai183004974",
-      "title": "アンデッドファクトリー　ヘルドライブ 44FS",
-      "price": "1,440 ¥(税込1,584 ¥)",
-      "link": "https://www.area-island.com/?pid=183004974",
       "shop": "Area Island",
       "extra": "",
       "prefiltered": true
@@ -12249,15 +12222,6 @@
       "extra": "распродано",
       "prefiltered": true
     },
-    "ai176924259": {
-      "uid": "ai176924259",
-      "title": "バスディ　フライハッチHF",
-      "price": "1,152 ¥(税込1,267 ¥)",
-      "link": "https://www.area-island.com/?pid=176924259",
-      "shop": "Area Island",
-      "extra": "",
-      "prefiltered": true
-    },
     "ai176908763": {
       "uid": "ai176908763",
       "title": "ディスプラウト　ピコイーグルプレーヤーF G2　【天照】",
@@ -12599,7 +12563,43 @@
       "shop": "Area Island",
       "extra": "распродано",
       "prefiltered": true
+    },
+    "ai176344632": {
+      "uid": "ai176344632",
+      "title": "ティモン×ロデオクラフト　ウッサ【ティモンVer.】",
+      "price": "1,650 ¥(税込1,815 ¥)",
+      "link": "https://www.area-island.com/?pid=176344632",
+      "shop": "Area Island",
+      "extra": "распродано",
+      "prefiltered": true
+    },
+    "ai176328722": {
+      "uid": "ai176328722",
+      "title": "ムカイ　KOMAYA26 SS　【細軸フック仕様】",
+      "price": "1,080 ¥(税込1,188 ¥)",
+      "link": "https://www.area-island.com/?pid=176328722",
+      "shop": "Area Island",
+      "extra": "",
+      "prefiltered": true
+    },
+    "ai176328269": {
+      "uid": "ai176328269",
+      "title": "ムカイ　KOMAYA31 F/SS/ZF",
+      "price": "1,080 ¥(税込1,188 ¥)",
+      "link": "https://www.area-island.com/?pid=176328269",
+      "shop": "Area Island",
+      "extra": "",
+      "prefiltered": true
+    },
+    "ai176268395": {
+      "uid": "ai176268395",
+      "title": "フェンウィック　GFS61CL-5J \"Smooth Twitcher\"【ベイトロッド】",
+      "price": "43,000 ¥(税込47,300 ¥)",
+      "link": "https://www.area-island.com/?pid=176268395",
+      "shop": "Area Island",
+      "extra": "",
+      "prefiltered": true
     }
   },
-  "last_check": "2026-12-28T06:56:06.668085+03:00"
+  "last_check": "2026-12-28T07:01:38.331905+03:00"
 }
