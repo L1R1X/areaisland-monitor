@@ -1,5 +1,14 @@
 {
   "items": {
+    "ai195502908": {
+      "uid": "ai195502908",
+      "title": "OSP　ボトムナッツ (BottomNuts)",
+      "price": "1,350 ¥(税込1,485 ¥)",
+      "link": "https://www.area-island.com/?pid=195502908",
+      "shop": "Area Island",
+      "extra": "",
+      "prefiltered": true
+    },
     "ai195445674": {
       "uid": "ai195445674",
       "title": "オフィスユーカリ　Bクラッシュ アルミ（BCR AL）【1091カラー】",
@@ -12592,5 +12601,5 @@
       "prefiltered": true
     }
   },
-  "last_check": "2026-12-29T06:51:20.574081+03:00"
+  "last_check": "2026-12-29T06:56:05.204529+03:00"
 }
