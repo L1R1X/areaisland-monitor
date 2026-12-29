@@ -3665,11 +3665,11 @@
     },
     "ai189911764": {
       "uid": "ai189911764",
-      "title": "O.S.P　メロ　【Melo】",
+      "title": "O.S.P　メロ　(Melo)",
       "price": "1,350 ¥(税込1,485 ¥)",
       "link": "https://www.area-island.com/?pid=189911764",
       "shop": "Area Island",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true
     },
     "ai189864901": {
@@ -12601,5 +12601,5 @@
       "prefiltered": true
     }
   },
-  "last_check": "2026-12-29T06:56:05.204529+03:00"
+  "last_check": "2026-12-29T07:01:41.460002+03:00"
 }
