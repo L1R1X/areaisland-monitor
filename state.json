@@ -645,7 +645,7 @@
       "price": "1,305 ¥(税込1,436 ¥)",
       "link": "https://www.area-island.com/?pid=194004962",
       "shop": "Area Island",
-      "extra": "распродано",
+      "extra": "",
       "prefiltered": true
     },
     "ai193966649": {
@@ -12601,5 +12601,5 @@
       "prefiltered": true
     }
   },
-  "last_check": "2026-12-29T06:41:16.798141+03:00"
+  "last_check": "2026-12-29T06:46:19.544072+03:00"
 }
